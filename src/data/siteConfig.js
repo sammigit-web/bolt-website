@@ -1,0 +1,16 @@
+export const siteConfig = {
+  name: 'DOS Autotransport & Pechhulpservice',
+  shortName: 'DOS Autotransport',
+  phone: '+31 6 16478151',
+  phoneHref: 'tel:+31616478151',
+  whatsappHref: 'https://wa.me/31616478151',
+  email: 'dos.autotransport@gmail.com',
+  emailHref: 'mailto:dos.autotransport@gmail.com',
+  owner: 'DOS Autotransport',
+  city: 'Haarlem',
+  country: 'Nederland',
+  availability: '24/7 bereikbaar',
+  regions: ['Nederland', 'België', 'Duitsland'],
+  maxPassengers: 2,
+  noSurcharge: true,
+}
